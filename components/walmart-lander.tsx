@@ -29,14 +29,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered to your inbox in time for Cyber Monday and Christmas.",
+    d: "Delivered to your inbox in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Cyber Monday Deals",
+    t: "Electronics",
     d: "Big savings on TVs, laptops, headphones, and smart devices.",
     icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
@@ -46,9 +46,14 @@ const CATEGORIES = [
     icon: "M12 3l5 6h-3l4 5h-3l4 5H5l4-5H6l4-5H7l5-6z M12 19v2",
   },
   {
-    t: "Christmas Gifts",
+    t: "Gifts & Toys",
     d: "Top toys, gadgets, and gifts for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
+  },
+  {
+    t: "Home & Kitchen",
+    d: "Air fryers, cookware, bedding, and cozy home essentials.",
+    icon: "M2 12h20 M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8 M4 8l16-4 M8.86 6.78l-.45-1.81a2 2 0 011.45-2.43l1.94-.48a2 2 0 012.43 1.46l.45 1.8",
   },
 ]
 
@@ -267,8 +272,8 @@ export default function WalmartRewardLander() {
               {"The Walmart Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals,
-              Christmas decor, and Christmas gifts.
+              Discover how shoppers are unlocking hidden discount codes on TVs, laptops,
+              decorations, kitchen essentials, and gifts this Christmas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -342,7 +347,7 @@ export default function WalmartRewardLander() {
             </h2>
           </div>
 
-          <div className="mt-12 grid md:grid-cols-3 gap-5 text-left">
+          <div className="mt-12 grid md:grid-cols-2 gap-5 text-left">
             {CATEGORIES.map((c, i) => (
               <div
                 key={c.t}
@@ -362,7 +367,7 @@ export default function WalmartRewardLander() {
                     <Icon d={c.icon} className="w-7 h-7" />
                   </div>
                 </div>
-                <div className="relative">
+                <div className="relative min-w-0 flex-1">
                   <h3 className="font-bold text-2xl">{c.t}</h3>
                   <p className="mt-2 text-gray-600 leading-relaxed">{c.d}</p>
                 </div>

@@ -13,7 +13,7 @@ const SITE_URL = "https://www.walmartdiscounts.com"
 const SITE_NAME = "Walmart Discounts"
 const TITLE = "The Walmart Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals, Christmas decor, and Christmas gifts. Complete 5+ deals in five simple steps and get your discount delivered to your inbox in time for Cyber Monday and Christmas."
+  "Discover how shoppers are unlocking hidden discount codes on TVs, laptops, decorations, kitchen essentials, and gifts this Christmas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,14 +25,16 @@ export const metadata: Metadata = {
     "Walmart promo code",
     "Walmart discounts",
     "Walmart deals",
-    "Walmart Cyber Monday deals",
-    "Walmart Cyber Monday discount code",
-    "Cyber Monday deals",
-    "Cyber Monday tech deals",
+    "Walmart Christmas deals",
+    "Walmart Christmas discount code",
+    "Walmart holiday season deals",
+    "Walmart TV and laptop deals",
     "Walmart Christmas decor deals",
-    "Christmas decorations discount",
+    "Christmas decor discount code",
     "Walmart Christmas gift deals",
     "Christmas gifts discount code",
+    "Walmart home and kitchen deals",
+    "kitchen appliances discount code",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -72,7 +74,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1376,
         height: 768,
-        alt: "A flat-screen TV, a laptop, a decorated Christmas tree with ornaments, and wrapped Christmas gifts with yellow price tags floating on a blue background",
+        alt: "A flat-screen TV, a laptop, an air fryer, a decorated tree with ornaments, and wrapped gifts with yellow price tags floating on a blue background",
       },
     ],
   },
